@@ -1,0 +1,15 @@
+Singly Linked List
+	1. Write a program to create a singly linked list and display its elements.
+	2. Implement functions to insert a node at the beginning and end of the linked list.
+ 	3. Write a function to delete the first occurrence of a given value in a linked list.
+	4. Write a function to count the total number of nodes in a linked list.
+	5. Write a function to search for an element in a linked list.
+	6. Write a function to reverse a singly linked list.
+        7. Given a sorted linked list, remove all duplicates so that each element appears only once.
+Doubly Linked List: 
+	1. Write a program to create a DLL with n nodes. Each node should store an integer. Traverse and print the list from: 		i) Head to Tail, ii) Tail to Head
+	2. Write a function to reverse a DLL and print the list after reversal.
+	3. Write a function to count the number of nodes in the DLL.
+	4. Implement a function to search for a value and return its position (index).
+	5. Find a node with a given value and update it with a new value.
+	6. Use forward and backward traversal to check if the list is a palindrome.
